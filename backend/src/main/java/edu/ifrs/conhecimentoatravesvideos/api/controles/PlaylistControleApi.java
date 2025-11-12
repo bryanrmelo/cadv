@@ -38,6 +38,13 @@ public class PlaylistControleApi {
         
         return pagedResourcesAssembler.toModel(playlists, playlistAssembler);
 	}
+    
+    @GetMapping("/{id}/usuario")
+    public CollectionModel<EntityModel<Playlist>> buscarPorUsuario(@PathVariable Long id) {
+        List<Playlist> playlists = playlistServico.buscarPorUsuario(id);
+        
+        return playlistAssembler.toCollectionModel(playlists);
+    }
 
     // @GetMapping("/{id}")
     // public CollectionModel<EntityModel<Playlist>> buscarPlaylistPorId(@PathVariable Long id) {
