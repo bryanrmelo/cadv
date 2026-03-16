@@ -26,3 +26,5 @@ Temporary Items
 .apdisk
 .DS_Store
 .vscode/
+backend/v2/Dockerfile
+backend/v2/docker-compose.yaml
